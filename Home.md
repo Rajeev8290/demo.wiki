@@ -9,7 +9,6 @@ With inadequacy, Angular team rewrote the framework from scratch. The improved v
 
 Angular also provides a whole ecosystem that called Angular CLI (stand for Command Line Interface) for building apps that includes a tool as well as solution for creating mobile web applications.
 
-![](https://qph.ec.quoracdn.net/main-qimg-f461e39bf3273763a1234972eb7d4fff)
 
 
 ***
@@ -18,5 +17,4 @@ Angular also provides a whole ecosystem that called Angular CLI (stand for Comma
 ### Getting the tools
 
 
-
-
+![](C:\Users\om\Pictures\Saved Pictures\om.jpg)
