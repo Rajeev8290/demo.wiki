@@ -18,3 +18,6 @@ Angular also provides a whole ecosystem that called Angular CLI (stand for Comma
 ### Getting the tools
 
 > Before work on Angular CLI, you must have Node.js and npm installed on your system.
+
+* To install Angular CLI, run:
+$ npm install -g @angular/cli
