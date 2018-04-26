@@ -7,6 +7,11 @@ So, let us first understand JavaScript - It is a simple scripting language inven
 The first version of Angular was created in 2009, and this was way ahead of its time. It solved lots of problems that have been fixed at the javascript language level.
 With inadequacy, Angular team rewrote the framework from scratch. The improved version of angular knowns as Angular2 is very promising. Built right into the framework is a way to do application routing, communicating with web servers, and more. You won’t need any extra packages to get a basic but fully functioning web app up and running.
 
+Angular also provides a whole ecosystem that called Angular CLI (stand for Command Line Interface) for building apps that includes a tool as well as solution for creating mobile web applications.
+
+![](https://qph.ec.quoracdn.net/main-qimg-f461e39bf3273763a1234972eb7d4fff)
+
+### Getting the tools
 
 
 
