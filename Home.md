@@ -13,8 +13,7 @@ Angular also provides a whole ecosystem that called Angular CLI (stand for Comma
 
 ***
 
+-![](https://qph.ec.quoracdn.net/main-qimg-f461e39bf3273763a1234972eb7d4fff)
 
 ### Getting the tools
 
-
-![](C:\Users\om\Pictures\Saved Pictures\om.jpg)
