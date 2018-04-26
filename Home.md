@@ -5,5 +5,9 @@ Angular is one of the most popular open-source client-side JavaScript frameworks
 So, let us first understand JavaScript - It is a simple scripting language invented specifically for use in web browsers to make websites more. It is a client-side language, which means all the action occurs on the client's side of things.
 
 The first version of Angular was created in 2009, and this was way ahead of its time. It solved lots of problems that have been fixed at the javascript language level.
-With inadequacy, Angular team rewrote the framework from scratch. The improved version of angular knowns as Angular2
+With inadequacy, Angular team rewrote the framework from scratch. The improved version of angular knowns as Angular2 is very promising. Built right into the framework is a way to do application routing, communicating with web servers, and more. You won’t need any extra packages to get a basic but fully functioning web app up and running.
+
+
+
+
 
