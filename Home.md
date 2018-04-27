@@ -21,14 +21,30 @@ Angular also provides a whole ecosystem that called Angular CLI (stand for Comma
 
 ### To install Angular CLI, run -
 The first step is to install it from npm: <br>
+
 `$ npm install -g @angular/cli`<br>
+
 Note: _The -g flag in the above command  being installed in a global scope._
 <br><br>
 ### Starting a new project -
+
 First use your terminal to navigate to a directory that will be the parent directory of your project, then run this command:<br>
-`$ ng new app-name`
+
+`$ ng new app-name`<br>
+
 **Note: **_ng new allows you to generate a new angular project with all the boilerplate files._
 <br>
-This will create a folder called `app-name`.
-<br><br>
 
+This will create a folder called `app-name`.
+<br>
+
+Here is the structure of your new project and will look like :
+> `├── README.md`<br>
+> `├── angular-cli.json`<br>
+> `├── e2e …`<br>
+> `├── karma.conf.js`<br>
+> `├── node_modules …`<br>
+> `├── package.json`<br>
+> `├── protractor.conf.js`<br>
+> `├── src …`<br>
+> `└── tslint.json`
