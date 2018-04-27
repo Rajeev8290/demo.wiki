@@ -50,4 +50,6 @@ Here is the structure of your new project and will look like :
 > `└── tslint.json`
 
 
-### Serving your project
+### Serving your project <br>
+
+`$ ng serve`
