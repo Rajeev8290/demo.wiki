@@ -65,14 +65,14 @@ _This will be visible by default angular cli on screen_ -
 <br>
 
 ### Add Features to Your Angular project-
-<br> <br>
+<br> 
 
 You can use the `ng generate` command to add features to your existing project: <br> 
 
-`ng generate class custom-class`: add a class to your application<br> 
-`ng generate component custom-component`: add a component to your application<br> 
-`ng generate directive custom-directive`: add a directive to your application<br> 
-`ng generate enum custom-enum`: add an enum to your application<br> 
-`ng generate module custom-module`: add a module to your application<br> 
-`ng generate pipe custom-pipe`: add a pipe to your application<br> 
-`ng generate service custom-service`: add a service to your application<br> 
+> `ng generate class custom-class`: add a class to your application<br> 
+> `ng generate component custom-component`: add a component to your application<br> 
+> `ng generate directive custom-directive`: add a directive to your application<br> 
+> `ng generate enum custom-enum`: add an enum to your application<br> 
+> `ng generate module custom-module`: add a module to your application<br> 
+> `ng generate pipe custom-pipe`: add a pipe to your application<br> 
+> `ng generate service custom-service`: add a service to your application<br> 
