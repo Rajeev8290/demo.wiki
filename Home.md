@@ -50,8 +50,11 @@ Here is the structure of your new project and will look like :
 > `└── tslint.json`
 
 
-### Serving your project <br>
+### Serving your project- <br>
 
 `$ ng serve` <br> 
 
-This will run on local server at `http://localhost:4200`. It will also watch for changes in your project and refresh the page automatically. `cd` into it then run above command.
+This will run on local server at `http://localhost:4200`. It will also watch for changes in your project and refresh the page automatically. `cd` into it then run above command. <br> 
+
+_This will be visible by default angular cli on screen_ -
+![Angular cli by default](https://cdn-images-1.medium.com/max/1000/1*7w2GNnKMBhvfJpzmtg-w3w.png)
