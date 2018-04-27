@@ -14,18 +14,20 @@ Angular also provides a whole ecosystem that called Angular CLI (stand for Comma
 ***
 
 
-## Getting the tools
+## Getting the tools <br><br>
 
 > Before work on Angular CLI, you must have Node.js and npm installed on your system.
 
 
-### To install Angular CLI, run -
+### To install Angular CLI, run -<br>
+
 The first step is to install it from npm: <br>
 
 `$ npm install -g @angular/cli`<br>
 
 Note: _The -g flag in the above command  being installed in a global scope._
 <br><br>
+
 ### Starting a new project -
 
 First use your terminal to navigate to a directory that will be the parent directory of your project, then run this command:<br>
@@ -49,6 +51,7 @@ Here is the structure of your new project and will look like :
 > `├── src …`<br>
 > `└── tslint.json`
 
+<br>
 
 ### Serving your project- <br>
 
@@ -58,3 +61,18 @@ This will run on local server at `http://localhost:4200`. It will also watch for
 
 _This will be visible by default angular cli on screen_ -
 ![Angular cli by default](https://cdn-images-1.medium.com/max/1000/1*7w2GNnKMBhvfJpzmtg-w3w.png)
+
+<br>
+
+### Add Features to Your Angular project-
+<br> <br>
+
+You can use the `ng generate` command to add features to your existing project: <br> 
+
+`ng generate class custom-class`: add a class to your application<br> 
+`ng generate component custom-component`: add a component to your application<br> 
+`ng generate directive custom-directive`: add a directive to your application<br> 
+`ng generate enum custom-enum`: add an enum to your application<br> 
+`ng generate module custom-module`: add a module to your application<br> 
+`ng generate pipe custom-pipe`: add a pipe to your application<br> 
+`ng generate service custom-service`: add a service to your application<br> 
