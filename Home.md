@@ -48,3 +48,6 @@ Here is the structure of your new project and will look like :
 > `├── protractor.conf.js`<br>
 > `├── src …`<br>
 > `└── tslint.json`
+
+
+### Serving your project
