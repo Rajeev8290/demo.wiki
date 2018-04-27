@@ -52,4 +52,6 @@ Here is the structure of your new project and will look like :
 
 ### Serving your project <br>
 
-`$ ng serve`
+`$ ng serve` <br> 
+
+This will run on local server at `http://localhost:4200`. It will also watch for changes in your project and refresh the page automatically. `cd` into it then run above command.
