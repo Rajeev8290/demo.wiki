@@ -7,17 +7,27 @@ So, let us first understand JavaScript - It is a simple scripting language inven
 The first version of Angular was created in 2009, and this was way ahead of its time. It solved lots of problems that have been fixed at the javascript language level.
 With inadequacy, Angular team rewrote the framework from scratch. The improved version of angular knowns as Angular2 is very promising. Built right into the framework is a way to do application routing, communicating with web servers, and more. You won’t need any extra packages to get a basic but fully functioning web app up and running.
 
-Angular also provides a whole ecosystem that called Angular CLI (stand for Command Line Interface) for building apps that includes a tool as well as solution for creating mobile web applications.
-
+Angular also provides a whole ecosystem that called Angular CLI (stand for Command Line Interface) for building apps that includes a tool as well as solution for creating mobile web applications. It is a new tool that makes it easy to get projects started, generate components, routes or services, serve your projects and to run tests.
 
 -![](https://qph.ec.quoracdn.net/main-qimg-f461e39bf3273763a1234972eb7d4fff)
 
 ***
 
 
-### Getting the tools
+## Getting the tools
 
 > Before work on Angular CLI, you must have Node.js and npm installed on your system.
 
-* To install Angular CLI, run:
-$ npm install -g @angular/cli
+
+### To install Angular CLI, run -
+The first step is to install it from npm: <br>
+`$ npm install -g @angular/cli`
+
+<br><br><br>
+
+### Starting a new project -
+First use your terminal to navigate to a directory that will be the parent directory of your project, then run this command:<br>
+`$ ng new app-name`
+
+<br><br><br>
+
