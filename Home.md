@@ -27,7 +27,8 @@ Note: _The -g flag in the above command  being installed in a global scope._
 ### Starting a new project -
 First use your terminal to navigate to a directory that will be the parent directory of your project, then run this command:<br>
 `$ ng new app-name`
+**Note: **_ng new allows you to generate a new angular project with all the boilerplate files._
 <br>
-This will create a folder called `app-name`. cd into it and run `ng serve`.
+This will create a folder called `app-name`.
 <br><br>
 
