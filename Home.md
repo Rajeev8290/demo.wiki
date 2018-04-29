@@ -28,6 +28,16 @@ The first step is to install it from npm: <br>
 Note: _The -g flag in the above command  being installed in a global scope._
 <br><br>
 
+`$ ng -v`<br>
+
+It should output the version of the application that was installed, like so:
+
+> ` Angular CLI: 1.7.0`<br>
+>  `Node: 8.9.4`<br>
+>  `OS: win32 x64`<br>
+>  `Angular:`<br>
+>  `...`
+
 ### Starting a new project -
 
 First use your terminal to navigate to a directory that will be the parent directory of your project, then run this command:<br>
@@ -69,23 +79,23 @@ _This will be visible by default angular cli on screen_ -
 
 You can use the `ng generate` command to add features to your existing project: <br> <br> 
 
-**Add a class to your application:**<br> 
+**Add a class to your project:**<br> 
 `ng generate class custom-class`
 
-**Add a component to your application:** <br> 
+**Add a component to your project:** <br> 
 `ng generate component custom-component`
 
-**Add a directive to your application** <br> 
+**Add a directive to your project** <br> 
 `ng generate directive custom-directive`: 
 
-**Add an enum to your application:** <br> 
+**Add an enum to your project:** <br> 
 `ng generate enum custom-enum`
 
-**Add a module to your application:** <br> 
+**Add a module to your project:** <br> 
 `ng generate module custom-module`
 
-**Add a pipe to your application** <br> 
+**Add a pipe to your project** <br> 
 `ng generate pipe custom-pipe`
 
-**Add a service to your application** <br> 
+**Add a service to your project** <br> 
 `ng generate service custom-service`
