@@ -34,7 +34,7 @@ First use your terminal to navigate to a directory that will be the parent direc
 
 `$ ng new app-name`<br>
 
-**Note: **_ng new allows you to generate a new angular project with all the boilerplate files._
+**Note : **_ng new allows you to generate a new angular project with all the boilerplate files._
 <br>
 
 This will create a folder called `app-name`.
@@ -67,12 +67,25 @@ _This will be visible by default angular cli on screen_ -
 ### Add Features to Your Angular project-
 <br> 
 
-You can use the `ng generate` command to add features to your existing project: <br> 
+You can use the `ng generate` command to add features to your existing project: <br> <br> 
 
-> `ng generate class custom-class`: add a class to your application<br> 
-> `ng generate component custom-component`: add a component to your application<br> 
-> `ng generate directive custom-directive`: add a directive to your application<br> 
-> `ng generate enum custom-enum`: add an enum to your application<br> 
-> `ng generate module custom-module`: add a module to your application<br> 
-> `ng generate pipe custom-pipe`: add a pipe to your application<br> 
-> `ng generate service custom-service`: add a service to your application<br> 
+**Add a class to your application:**<br> 
+`ng generate class custom-class`
+
+**Add a component to your application:** <br> 
+`ng generate component custom-component`
+
+**Add a directive to your application** <br> 
+`ng generate directive custom-directive`: 
+
+**Add an enum to your application:** <br> 
+`ng generate enum custom-enum`
+
+**Add a module to your application:** <br> 
+`ng generate module custom-module`
+
+**Add a pipe to your application** <br> 
+`ng generate pipe custom-pipe`
+
+**Add a service to your application** <br> 
+`ng generate service custom-service`
