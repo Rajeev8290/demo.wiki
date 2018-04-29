@@ -1,4 +1,4 @@
-### What is Angular?
+## What is Angular?
 
 Angular is one of the most popular open-source client-side JavaScript frameworks and it is super set of JavaScript that makes it easy to build applications with the web in HTML CSS and either JavaScript or a language like a Typescript to JavaScript and . It was specifically designed to build SPA (Single page application) in accordance with best practices for web development. It Developed and maintained by Google.
 
@@ -11,7 +11,23 @@ Angular also provides a whole ecosystem that called Angular CLI (stand for Comma
 
 -![](https://qph.ec.quoracdn.net/main-qimg-f461e39bf3273763a1234972eb7d4fff)
 
-***
+*** 
+
+## Features <br> 
+
+### Bootstrapping a project<br>
+It creates the initial project structure with a root `NgModule `and a root component and bootstraps it using the `platformBootstrapDynamic` method.
+
+### Serving and live reloading<br>
+The CLI starts a local web-server so we can view our application in the browser via `localhost:4200`.
+
+### Code generation<br>
+Using the CLI we can create components directives, services, pipes etc…​ all from the command line with all the necessary files, folders and boilerplate code included.
+
+### Testing <br>
+The generated code also comes with bootstrapped jasmine test spec files, we can use the CLI to compile and run all the tests with a single command.
+
+Whenever the CLI detects changes to any file it re-runs all the tests automatically in the background.<br>
 
 
 ## Getting the tools <br><br>
@@ -19,7 +35,7 @@ Angular also provides a whole ecosystem that called Angular CLI (stand for Comma
 > Before work on Angular CLI, you must have Node.js and npm installed on your system.
 
 
-### To install Angular CLI, run -<br>
+## To install Angular CLI, run -<br>
 
 The first step is to install it from npm: <br>
 
@@ -38,7 +54,7 @@ It should output the version of the application that was installed, like so:
 >  `Angular:`<br>
 >  `...`
 
-### Starting a new project -
+## Starting a new project -
 
 First use your terminal to navigate to a directory that will be the parent directory of your project, then run this command:<br>
 
@@ -63,7 +79,7 @@ Here is the structure of your new project and will look like :
 
 <br>
 
-### Serving your project- <br>
+## Serving your project- <br>
 
 `$ ng serve` <br> 
 
@@ -74,7 +90,7 @@ _This will be visible by default angular cli on screen_ -
 
 <br>
 
-### Add Features to Your Angular project-
+## Add Features to Your Angular project-
 <br> 
 
 You can use the `ng generate` command to add features to your existing project: <br> <br> 
