@@ -27,12 +27,12 @@ Using the CLI we can create components directives, services, pipes etc…​ all
 ### Testing <br>
 The generated code also comes with bootstrapped jasmine test spec files, we can use the CLI to compile and run all the tests with a single command.
 
-Whenever the CLI detects changes to any file it re-runs all the tests automatically in the background.<br>
+Whenever the CLI detects changes to any file it re-runs all the tests automatically in the background.<br><br>
 
 
-## Getting the tools <br><br>
+## Getting the tools - <br>
 
-> Before work on Angular CLI, you must have Node.js and npm installed on your system.
+> Before work on Angular CLI, you must have Node.js and npm installed on your system. <br> <br>
 
 
 ## To install Angular CLI, run -<br>
@@ -52,7 +52,7 @@ It should output the version of the application that was installed, like so:
 >  `Node: 8.9.4`<br>
 >  `OS: win32 x64`<br>
 >  `Angular:`<br>
->  `...`
+>  `...` <br> <br>
 
 ## Starting a new project -
 
@@ -93,7 +93,7 @@ _This will be visible by default angular cli on screen_ -
 ## Add Features to Your Angular project-
 <br> 
 
-You can use the `ng generate` command to add features to your existing project: <br> <br> 
+You can use the `ng generate` command to add features to your existing project: <br>
 
 **Add a class to your project:**<br> 
 `ng generate class custom-class`
@@ -114,4 +114,19 @@ You can use the `ng generate` command to add features to your existing project: 
 `ng generate pipe custom-pipe`
 
 **Add a service to your project** <br> 
-`ng generate service custom-service`
+`ng generate service custom-service` <br><br>
+
+
+## Create a build - <br>
+
+The `ng build` command is basically used for create a build file that generate a `dist` folder (bundles of all our javascript, css, html into a smaller set of files) which we can host on another site simply. <br> <br>
+
+**This outputs these files  look like :** <Br> 
+> `├── assets` <br>
+> `├── index.html`<br>
+> `├── inline.js`<br>
+> `├── inline.map`<br>
+> `├── main.bundle.js`<br>
+> `├── main.map`<br>
+> `├── styles.bundle.js`<br>
+> `└── styles.map`<br>
