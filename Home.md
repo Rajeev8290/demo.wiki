@@ -1,6 +1,6 @@
 ## What is Angular?
 
-Angular is one of the most popular open-source client-side JavaScript frameworks and it is super set of JavaScript that makes it easy to build applications with the web in HTML CSS and either JavaScript or a language like a Typescript to JavaScript and . It was specifically designed to build SPA (Single page application) in accordance with best practices for web development. It Developed and maintained by Google.
+Angular is one of the most popular open-source client-side JavaScript frameworks that makes it easy to build applications with the web in HTML CSS and either JavaScript or a language like a Typescript to JavaScript and . It was specifically designed to build SPA (Single page application) in accordance with best practices for web development. It Developed and maintained by Google.
 
 So, let us first understand JavaScript - It is a simple scripting language invented specifically for use in web browsers to make websites more. It is a client-side language, which means all the action occurs on the client's side of things.
 
